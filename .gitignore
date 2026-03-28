@@ -1,0 +1,10 @@
+__pycache__/
+*.csv
+golden_records_output/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.pyc
+*.pyo
+*.pyd
+.env
